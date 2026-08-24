@@ -1,3 +1,5 @@
 module github.com/containous/whoami
 
-require github.com/gorilla/websocket v1.2.0
+go 1.26.5
+
+require github.com/gorilla/websocket v1.5.3
